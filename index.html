@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QuickSort Demo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>QuickSort Demo</h1>
+    <p>Enter comma-separated numbers and click Sort.</p>
+
+    <label for="numbers-input">Numbers</label>
+    <input id="numbers-input" type="text" placeholder="5, 2, 9, 1, 5, 6" aria-label="numbers" />
+
+    <div class="buttons">
+      <button id="sort-btn" type="button">Sort</button>
+      <button id="clear-btn" type="button">Clear</button>
+    </div>
+
+    <div id="error" class="error" aria-live="polite"></div>
+
+    <section class="result-block">
+      <h2>Result</h2>
+      <div><strong>Original:</strong> <span id="original-output">(not sorted yet)</span></div>
+      <div><strong>Sorted:</strong> <span id="sorted-output">(not sorted yet)</span></div>
+    </section>
+
+    <section class="notes">
+      <h2>How this works</h2>
+      <ol>
+        <li>Input is parsed and validated.</li>
+        <li>QuickSort runs on a copy for immutability.</li>
+        <li>Result is shown with original array preserved.</li>
+      </ol>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
